@@ -7,7 +7,9 @@ One static page for the app's marketing site. No build step, no framework, no de
   (`features-v2b-en_music.mp4`, `features-v2b-en_sfx.mp4`) and its cover. The sound button swaps between the two videos
   by building the file name in the script, so keep both names.
 - The App Store and Google Play links are the `apple` and `android` constants in the script, and are repeated in the
-  JSON-LD block. Change both places together.
+  JSON-LD block and in `get/index.html`. Change all places together.
+- `get/index.html`: the download link, https://247voicerecorder.com/get. Phones go straight to their store; computers go
+  to the homepage. It only redirects, so it has no design of its own.
 
 ## Rules
 
