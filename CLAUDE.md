@@ -3,9 +3,12 @@
 One static page for the app's marketing site. No build step, no framework, no dependencies.
 
 - `index.html`: all the text, styles (in `<style>`) and scripts (at the end of the file).
-- `assets/`: logo, app screenshots (`screen-1..5.webp`), the feature video in two versions
-  (`features-v2b-en_music.mp4`, `features-v2b-en_sfx.mp4`) and its cover. The sound button swaps between the two videos
-  by building the file name in the script, so keep both names.
+- The page is one screen: three lines, the store buttons and a looping app video. The lines light up in step with the
+  video; `data-at` on each line is the second where its part starts, so change it when the video changes.
+  On phones the video comes first and only the current line shows under it, sized so the logo row with
+  its Get button stays in view. The logo sits next to the download buttons, and the video starts and ends on it.
+- `assets/`: logo, `hero.mp4` (20 s loop, no sound), its cover, the still for people who turn motion off
+  (`hero-text.webp`) and the headline font. The older `screen-*` and `features-*` files are not loaded by the page.
 - The App Store and Google Play links are the `apple` and `android` constants in the script, and are repeated in the
   JSON-LD block and in `get/index.html`. Change all places together.
 - `get/index.html`: the download link, https://247voicerecorder.com/get. Phones go straight to their store; computers go
