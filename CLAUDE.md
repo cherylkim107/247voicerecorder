@@ -11,11 +11,11 @@ One static page for the app's marketing site. No build step, no framework, no de
 
 ## Rules
 
-- Pushing to `main` publishes. Pull before editing. Show the change locally and get a yes before pushing.
+- Pushing to `main` publishes to the live site, https://247voicerecorder.com. Pull before editing. Show the change locally and get a yes before pushing.
 - Two people edit this. Never force-push or rewrite history; undo with `git revert`.
-- Keep asset links relative (`assets/...`), so the page works on the test address and on the real domain.
+- Keep asset links relative (`assets/...`), so the page also works when opened locally.
 - This repository is public. Never commit passwords, keys, customer data or private notes.
 - Keep it one light page: compress new images to WebP and keep videos under about 5 MB.
 - Check every change at phone width (about 390px) and desktop width.
 - Only state app features and privacy claims that are true of the current app. Ask if unsure.
-- Do not add a `CNAME` file or change the Pages settings without the owner's go-ahead: that switches the live domain.
+- Never delete or edit the `CNAME` file or change the Pages settings: that takes the live domain offline.

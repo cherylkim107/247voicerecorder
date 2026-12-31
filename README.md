@@ -2,10 +2,9 @@
 
 The one-page website for the 24/7 Voice Recorder app.
 
-- Test copy: https://cherylkim107.github.io/247voicerecorder/
-- Main address: https://247voicerecorder.com (still served from the old host until the domain is switched)
+- Live site: https://247voicerecorder.com
 
-Anything pushed to `main` is published to the test copy within a few minutes.
+Anything pushed to `main` goes live for customers within a few minutes.
 
 ## First-time setup
 
